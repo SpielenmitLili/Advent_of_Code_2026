@@ -1995,7 +1995,7 @@ VALUES
 (751);
 
 -- Find the most common IDs in the database
-select ID, count(*) as count_id
+select TOP 3 ID, count(*) as count_id
 FROM day_1
 GROUP BY ID
 ORDER BY count_id desc
